@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Martin
 
-<!--
-**martinsmilowskii/martinsmilowskii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer (front-end leaning), 7+ years with TypeScript. Based in Kraków, Poland.
 
-Here are some ideas to get you started:
+Most of my work is commercial, so the code is private. Here is what I can show or describe:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Optician chain** - https://optyk.salvia.pl
+  Next.js 16, React 19, MUI, Contentful, NestJS API. Designed and built solo, from Figma to deployment.
+- **Product configurator** (Fairbox, private)
+  Canvas editor for print products: Nuxt 3, TypeScript, Konva.
+- **Print service** (Fairbox, private)
+  Turns customer designs into print-ready PDFs: NestJS, BullMQ, Playwright.
+
+Happy to walk through architecture and decisions on a call.
+
+[LinkedIn](https://www.linkedin.com/in/martin-%C5%9Bmi%C5%82owski-1a1b22152/)

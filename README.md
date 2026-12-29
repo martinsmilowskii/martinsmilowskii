@@ -16,7 +16,7 @@ Most of my work is commercial, so the code is private. Here is what I can show o
   Canvas editor for print products: Nuxt 3, TypeScript, Konva.
 - **Print service**<br>
   Turns customer designs into print-ready PDFs: NestJS, BullMQ, Playwright.
-- **Enlighten** (agency, 2019-2021) - https://enlighten.pl<br>
+- **Enlighten** - https://enlighten.pl<br>
   Junior Front-End Developer: Nuxt websites, headless WordPress, UI and canvas animations.
 
 Happy to walk through architecture and decisions on a call.

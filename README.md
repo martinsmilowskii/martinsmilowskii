@@ -6,6 +6,10 @@ Most of my work is commercial, so the code is private. Here is what I can show o
 
 - **Optician chain** - https://optyk.salvia.pl<br>
   Next.js 16, React 19, MUI, Contentful, NestJS API. Designed and built solo, from Figma to deployment.
+- **Dental clinic** - https://www.dental.silesia.pl<br>
+  Nuxt 4, TypeScript, Vuetify, Contentful, NestJS API. AI chat assistant in development (LangGraph.js, Claude).
+- **Content studio** - https://lumicontentlab.pl<br>
+  Next.js 16, React 19. Static site with an interactive flipbook offer and a price planner.
 - **Product configurator** (Fairbox, private)<br>
   Canvas editor for print products: Nuxt 3, TypeScript, Konva.
 - **Print service** (Fairbox, private)<br>

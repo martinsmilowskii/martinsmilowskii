@@ -10,8 +10,8 @@ Most of my work is commercial, so the code is private. Here is what I can show o
   Nuxt 4, TypeScript, Vuetify, Contentful, NestJS API. AI chat assistant in development (LangGraph.js, Claude).
 - **Content studio** - https://lumicontentlab.pl<br>
   Next.js 16, React 19. Static site with an interactive flipbook offer and a price planner.
-- **PIM / order-management SaaS** (Fairbox, private)<br>
-  Multi-tenant platform for marketplace sellers: products, auctions, orders, shipping and invoices, integrated with Allegro, Vinted, Erli and Castorama. Main frontend developer: Nuxt 3, TypeScript, Tailwind CSS, Pinia, TanStack Query, Zod, Vitest.
+- **PIM frontend core** (Fairbox, private)<br>
+  Core frontend of a multi-tenant PIM / order-management SaaS for marketplace sellers: products, auctions, orders, shipping and invoices, integrated with Allegro, Vinted, Erli and Castorama. Main frontend developer: Nuxt 3, TypeScript, Tailwind CSS, Pinia, TanStack Query, Zod, Vitest.
 - **Product configurator** (Fairbox, private)<br>
   Canvas editor for print products: Nuxt 3, TypeScript, Konva.
 - **Print service** (Fairbox, private)<br>
